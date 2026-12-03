@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Sanjha Sewa Kendra SSK Logo</title><desc id="desc">Sanjha Sewa Kendra logo with SSK service desk emblem in navy, saffron and green.</desc>
+<rect width="1200" height="340" rx="18" fill="#fff"/>
+<g transform="translate(18 12)">
+ <circle cx="158" cy="158" r="139" fill="none" stroke="#f28b16" stroke-width="17" stroke-dasharray="470 405" transform="rotate(135 158 158)"/>
+ <circle cx="158" cy="158" r="139" fill="none" stroke="#168b45" stroke-width="17" stroke-dasharray="330 545" transform="rotate(-45 158 158)"/>
+ <path d="M66 125 Q95 90 123 126 L158 162 L193 126 Q221 91 250 125 L225 178 Q205 212 158 218 Q111 212 91 178Z" fill="#193a8a"/>
+ <circle cx="108" cy="93" r="17" fill="#f28b16"/><circle cx="158" cy="70" r="19" fill="#193a8a"/><circle cx="208" cy="93" r="17" fill="#168b45"/>
+ <rect x="76" y="175" width="164" height="94" rx="10" fill="#17347d" stroke="#f28b16" stroke-width="5"/>
+ <rect x="88" y="187" width="140" height="64" rx="5" fill="#fff"/>
+ <text x="158" y="232" font-family="Arial,sans-serif" font-size="48" font-weight="800" text-anchor="middle" fill="#17347d">SSK</text>
+ <path d="M46 286 Q158 340 270 286 L250 312 Q158 357 66 312Z" fill="#17347d"/>
+</g>
+<g font-family="Arial,'Noto Sans Gurmukhi',sans-serif" fill="#172f78">
+ <text x="330" y="111" font-size="61" font-weight="800">ਸਾਂਝਾ ਸੇਵਾ ਕੇਂਦਰ</text>
+ <path d="M330 137 H1148" stroke="#f28b16" stroke-width="5"/>
+ <circle cx="739" cy="137" r="13" fill="#17347d"/><circle cx="739" cy="137" r="7" fill="none" stroke="#fff" stroke-width="2"/>
+ <text x="330" y="218" font-size="66" font-weight="800" letter-spacing="-1">Sanjha Sewa Kendra</text>
+ <rect x="330" y="244" width="815" height="54" rx="27" fill="#17347d"/>
+ <text x="737" y="281" text-anchor="middle" font-size="28" font-weight="700" font-style="italic" fill="#fff">Seva • Sahuliyat • Sada Hi Aapke Saath</text>
+</g>
+<path d="M328 320 Q600 292 870 318 Q1030 335 1152 307" fill="none" stroke="#f28b16" stroke-width="7" stroke-linecap="round"/>
+<path d="M350 330 Q620 306 880 329 Q1030 344 1140 320" fill="none" stroke="#168b45" stroke-width="5" stroke-linecap="round"/>
+</svg>
