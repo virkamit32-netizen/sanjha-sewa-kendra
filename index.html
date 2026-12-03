@@ -6,14 +6,14 @@
 <style>
 :root{--navy:#202b78;--gold:#e7cf75;--ink:#25283a;--muted:#6b6b6b}
 *{box-sizing:border-box}body{margin:0;background:#eef0f6;color:var(--ink);font:14px Arial,"Noto Sans Gurmukhi",sans-serif}
-header{background:#fff;padding:10px 24px;border-bottom:4px solid var(--navy);display:flex;justify-content:center;align-items:center}header img{width:min(100%,430px);max-height:92px;object-fit:contain}
+header{background:#fff;padding:16px 24px;border-bottom:4px solid var(--navy);display:flex;justify-content:center;align-items:center}header .site-name{font-size:26px;font-weight:800;letter-spacing:.3px;color:var(--navy);text-align:center}
 main{max-width:1160px;margin:20px auto;padding:0 15px;display:grid;grid-template-columns:minmax(280px,350px) minmax(0,1fr);gap:18px}
 .panel,.preview{background:#fff;border:1px solid #d9deea;border-radius:9px;padding:16px;box-shadow:0 4px 16px #1725540b}
 h2{font-size:17px;margin:0 0 14px;color:var(--navy)}.field{display:flex;flex-direction:column;gap:6px;margin:12px 0}label{font-size:12px;font-weight:700;color:#555e70}input{width:100%;border:1px solid #cbd2df;border-radius:6px;padding:10px;font:inherit}
 .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}button{border:0;border-radius:6px;padding:10px 13px;font-weight:700;cursor:pointer;background:var(--navy);color:#fff}button.secondary{background:#e9edf6;color:var(--navy)}button.danger{background:#a33a3a}.hint{font-size:11px;color:#687083;line-height:1.5}
 .receipt{border:5px solid var(--navy);padding:5px;background:#fff;max-width:800px;margin:auto}.r-inner{border:1px solid #cbd0db}
 .r-top{background:var(--navy);color:#fff;text-align:center;padding:9px 8px;font-size:12px;font-weight:bold;letter-spacing:.35px}
-.r-head{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;gap:12px;min-height:94px}.brand img{display:block;width:245px;max-width:100%;max-height:75px;object-fit:contain}
+.r-head{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;gap:12px;min-height:82px}.brand{font-size:22px;font-weight:800;color:var(--navy);line-height:1.25}.brand small{display:block;font-size:11px;font-weight:500;color:#555;margin-top:4px}
 .appbox{border:3px solid var(--navy);padding:8px 10px;text-align:center;min-width:155px;max-width:42%}.appbox small{display:block;font-size:9px;color:#666;font-weight:bold}.appbox b{font-size:18px;letter-spacing:1px;overflow-wrap:anywhere}
 .servicebar{background:#fffbea;border-top:1px solid var(--gold);border-bottom:2px solid var(--gold);padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}.servicebar small{display:block;color:#737373;font-size:9px;font-weight:bold;margin-bottom:4px}.servicebar strong{font-size:15px}.servicebar .right{text-align:right;white-space:nowrap}
 .details{padding:13px 14px 10px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.section-title{font-size:11px;font-weight:bold;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:6px;margin-bottom:6px}
@@ -21,11 +21,11 @@ h2{font-size:17px;margin:0 0 14px;color:var(--navy)}.field{display:flex;flex-dir
 .amount-panel{margin:0 14px 12px;border:1px solid #c9b56b;background:#fffefa;padding:10px 12px}.amount-panel .section-title{margin-bottom:7px}.amount-row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px dashed #ddd;font-size:12px}.amount-row.total{border-top:3px solid #e58b28;border-bottom:0;margin-top:7px;padding-top:9px;font-weight:bold}.amount-row.total b{font-size:23px;color:#39744b}
 .verify{margin:0 14px 12px;border:1px dashed #aaa;padding:11px 13px;display:flex;align-items:center;gap:14px;min-height:74px}.verify-mark{width:58px;height:58px;border:2px solid var(--navy);display:grid;place-items:center;color:var(--navy);font-weight:900;font-size:13px;text-align:center;flex-shrink:0}.verify-content{flex:1}.verify-title{font-size:11px;color:var(--navy);font-weight:bold;border-bottom:2px solid var(--navy);padding-bottom:5px;margin-bottom:5px}.verify-content p{margin:3px 0;font-size:10px;color:#555}.helpline{font-size:18px!important;font-weight:bold;color:var(--navy)!important}
 .r-foot{border-top:3px solid var(--navy);padding:7px 10px;text-align:center;font-size:9px;color:#666}.history{margin-top:20px}.history-item{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #eee;padding:8px 0;gap:8px;font-size:12px}
-@media(max-width:850px){main{grid-template-columns:1fr}.receipt{min-width:0}.details{grid-template-columns:1fr}}@media(max-width:480px){.r-head{padding:10px;flex-wrap:wrap}.brand img{width:190px}.appbox{min-width:130px}.servicebar{align-items:flex-start;flex-direction:column}.servicebar .right{text-align:left}.verify{gap:8px;padding:8px}.verify-mark{width:48px;height:48px}}
+@media(max-width:850px){main{grid-template-columns:1fr}.receipt{min-width:0}.details{grid-template-columns:1fr}}@media(max-width:480px){.r-head{padding:10px;flex-wrap:wrap}.brand{font-size:18px}.appbox{min-width:130px}.servicebar{align-items:flex-start;flex-direction:column}.servicebar .right{text-align:left}.verify{gap:8px;padding:8px}.verify-mark{width:48px;height:48px}}
 @media print{body{background:#fff}header,.no-print,main>.panel{display:none!important}main{display:block;margin:0;padding:0}.preview{border:0;box-shadow:none;padding:0}.receipt{max-width:none;width:100%;border-width:4px;border-radius:0}.details{grid-template-columns:1fr 1fr}@page{size:A4 portrait;margin:10mm}}
 </style></head>
 <body>
-<header><img src="assets/ssk-logo.svg" alt="Sanjha Sewa Kendra SSK Logo"></header>
+<header><div class="site-name">SANJHA SEWA KENDRA</div></header>
 <main>
 <section class="panel no-print">
 <h2>Create Receipt / ਰਸੀਦ ਬਣਾਓ</h2>
@@ -41,7 +41,7 @@ h2{font-size:17px;margin:0 0 14px;color:var(--navy)}.field{display:flex;flex-dir
 </section>
 <section class="preview"><div class="receipt"><div class="r-inner">
 <div class="r-top">SANJHA SEWA KENDRA | CUSTOMER PAYMENT RECEIPT</div>
-<div class="r-head"><div class="brand"><img src="assets/ssk-logo.svg" alt="Sanjha Sewa Kendra SSK Logo"></div><div class="appbox"><small>ਅਰਜ਼ੀ ਨੰਬਰ | APPLICATION NO.</small><b id="p-appNo">—</b></div></div>
+<div class="r-head"><div class="brand">SANJHA SEWA KENDRA<small>ਸਾਂਝਾ ਸੇਵਾ ਕੇਂਦਰ</small></div><div class="appbox"><small>ਅਰਜ਼ੀ ਨੰਬਰ | APPLICATION NO.</small><b id="p-appNo">—</b></div></div>
 <div class="servicebar"><div><small>ਸੇਵਾ ਦਾ ਨਾਮ | SERVICE NAME</small><strong id="p-service">—</strong></div><div class="right"><small>ਰਸੀਦ ਦੀ ਮਿਤੀ | RECEIPT DATE</small><strong id="p-receiptDate">—</strong></div></div>
 <div class="details">
 <div><div class="section-title">ਗਾਹਕ ਦਾ ਵੇਰਵਾ | CUSTOMER DETAILS</div><div class="data-table">
