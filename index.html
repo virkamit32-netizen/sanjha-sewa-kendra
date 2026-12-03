@@ -17,6 +17,7 @@ h2{font-size:17px;margin:0 0 15px;color:var(--navy)}.field{display:flex;flex-dir
 .servicebar{background:#fffbea;border-top:1px solid var(--gold);border-bottom:2px solid var(--gold);padding:13px 16px}.servicebar small{display:block;color:#737373;font-size:10px;font-weight:bold}.servicebar strong{font-size:16px}
 .details{padding:18px}.section-title{font-size:12px;font-weight:bold;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:7px;margin-bottom:8px}
 .data-table{border:1px solid #ddd}.data-row{display:grid;grid-template-columns:40% 60%;min-height:48px;border-bottom:1px solid #ddd}.data-row:last-child{border:0}.key{background:#f5f5f5;padding:12px;font-size:11px;color:#666;font-weight:bold}.val{padding:12px;font-size:14px;font-weight:bold;overflow-wrap:anywhere}
+.amount-row{background:#fffbea}.amount-row .val{font-size:18px;color:#39744b}
 .r-foot{border-top:3px solid var(--navy);padding:10px;text-align:center;font-size:10px;color:#666}.history{margin-top:22px}.history-item{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #eee;padding:9px 0;gap:8px;font-size:13px}
 @media(max-width:820px){main{grid-template-columns:1fr}.receipt{min-width:0}}@media print{body{background:#fff}header,.no-print,main>.panel{display:none!important}main{display:block;margin:0;padding:0}.preview{border:0;box-shadow:none;padding:0}.receipt{max-width:none;width:100%;border-width:4px;border-radius:0}@page{size:A4 portrait;margin:12mm}}
 </style></head>
@@ -29,8 +30,10 @@ h2{font-size:17px;margin:0 0 15px;color:var(--navy)}.field{display:flex;flex-dir
 <div class="field"><label for="customer">Customer Name / ਗਾਹਕ ਦਾ ਨਾਮ</label><input id="customer" placeholder="Enter customer name"></div>
 <div class="field"><label for="mobile">Mobile No. / ਮੋਬਾਈਲ ਨੰਬਰ</label><input id="mobile" type="tel" inputmode="numeric" placeholder="Enter mobile number"></div>
 <div class="field"><label for="service">Service Name / ਸੇਵਾ ਦਾ ਨਾਮ</label><input id="service" placeholder="Enter service name"></div>
+<div class="field"><label for="serviceDate">Date of Service / ਸੇਵਾ ਦੀ ਮਿਤੀ</label><input id="serviceDate" type="date"></div>
+<div class="field"><label for="amount">Amount (₹) / ਰਕਮ</label><input id="amount" type="number" min="0" step="0.01" placeholder="Enter amount"></div>
 <div class="actions"><button id="save">Save Receipt</button><button class="secondary" id="new">New / Clear</button><button class="secondary" id="print">Print / PDF</button></div>
-<p class="hint">Only these four details appear on the receipt. Saved records stay in this browser on this device; they are not synced to other devices. This is an independent Sanjha Sewa Kendra receipt, not an official government receipt.</p>
+<p class="hint">Receipt details are saved in this browser on this device only; they are not synced to other devices. This is an independent Sanjha Sewa Kendra receipt, not an official government receipt.</p>
 <div class="history"><h2>Saved Receipts / ਪੁਰਾਣੀਆਂ ਰਸੀਦਾਂ</h2><input id="search" placeholder="Search customer, application no. or service"><div id="historyList"></div></div>
 </section>
 <section class="preview"><div class="receipt"><div class="r-inner">
@@ -40,19 +43,24 @@ h2{font-size:17px;margin:0 0 15px;color:var(--navy)}.field{display:flex;flex-dir
 <div class="details"><div class="section-title">ਗਾਹਕ ਦਾ ਵੇਰਵਾ | CUSTOMER DETAILS</div><div class="data-table">
 <div class="data-row"><div class="key">ਗਾਹਕ ਦਾ ਨਾਮ<br>CUSTOMER NAME</div><div class="val" id="p-customer">—</div></div>
 <div class="data-row"><div class="key">ਮੋਬਾਈਲ ਨੰਬਰ<br>MOBILE NO.</div><div class="val" id="p-mobile">—</div></div>
+<div class="data-row"><div class="key">ਸੇਵਾ ਦੀ ਮਿਤੀ<br>DATE OF SERVICE</div><div class="val" id="p-serviceDate">—</div></div>
+<div class="data-row amount-row"><div class="key">ਰਕਮ<br>AMOUNT</div><div class="val" id="p-amount">₹ 0.00</div></div>
 </div></div>
 <div class="r-foot">Thank you for using Sanjha Sewa Kendra services. / ਸਾਂਝਾ ਸੇਵਾ ਕੇਂਦਰ ਦੀਆਂ ਸੇਵਾਵਾਂ ਲੈਣ ਲਈ ਧੰਨਵਾਦ।</div>
 </div></div></section>
 </main>
 <script>
-const fields=['appNo','customer','mobile','service'];const $=id=>document.getElementById(id);
+const fields=['appNo','customer','mobile','service','serviceDate','amount'];const $=id=>document.getElementById(id);
+const today=()=>new Date().toISOString().slice(0,10);
+const dateText=v=>v?new Date(v+'T00:00:00').toLocaleDateString('en-IN',{day:'2-digit',month:'2-digit',year:'numeric'}):'—';
+const money=v=>'₹ '+(Number(v)||0).toFixed(2);
 function current(){return Object.fromEntries(fields.map(id=>[id,$(id).value.trim()]));}
-function render(){const d=current();fields.forEach(id=>$('p-'+id).textContent=d[id]||'—');}
+function render(){const d=current();['appNo','customer','mobile','service'].forEach(id=>$('p-'+id).textContent=d[id]||'—');$('p-serviceDate').textContent=dateText(d.serviceDate);$('p-amount').textContent=money(d.amount);}
 function load(d){fields.forEach(id=>$(id).value=d[id]||'');render();}
 function records(){try{return JSON.parse(localStorage.getItem('sskSimpleReceipts')||'[]')}catch{return []}}
-function showHistory(){const q=$('search').value.toLowerCase();const root=$('historyList');root.replaceChildren();records().filter(d=>fields.some(k=>(d[k]||'').toLowerCase().includes(q))).slice().reverse().forEach(d=>{const row=document.createElement('div');row.className='history-item';const label=document.createElement('span');label.textContent=(d.appNo||'No application no.')+' · '+(d.customer||'No name')+' · '+(d.service||'');const open=document.createElement('button');open.className='secondary';open.textContent='Open';open.onclick=()=>load(d);const del=document.createElement('button');del.className='danger';del.textContent='Delete';del.onclick=()=>{if(confirm('Delete this receipt record?')){localStorage.setItem('sskSimpleReceipts',JSON.stringify(records().filter(x=>x.key!==d.key)));showHistory();}};row.append(label,open,del);root.append(row);});}
+function showHistory(){const q=$('search').value.toLowerCase();const root=$('historyList');root.replaceChildren();records().filter(d=>fields.some(k=>(d[k]||'').toLowerCase().includes(q))).slice().reverse().forEach(d=>{const row=document.createElement('div');row.className='history-item';const label=document.createElement('span');label.textContent=(d.appNo||'No application no.')+' · '+(d.customer||'No name')+' · '+(d.service||'')+' · '+money(d.amount);const open=document.createElement('button');open.className='secondary';open.textContent='Open';open.onclick=()=>load(d);const del=document.createElement('button');del.className='danger';del.textContent='Delete';del.onclick=()=>{if(confirm('Delete this receipt record?')){localStorage.setItem('sskSimpleReceipts',JSON.stringify(records().filter(x=>x.key!==d.key)));showHistory();}};row.append(label,open,del);root.append(row);});}
 fields.forEach(id=>$(id).addEventListener('input',render));
-$('save').onclick=()=>{const d=current();if(fields.some(k=>!d[k])){alert('Please fill all four details.');return;}const all=records();const key=d.appNo;const idx=all.findIndex(x=>x.key===key);d.key=key;if(idx>=0)all[idx]=d;else all.push(d);localStorage.setItem('sskSimpleReceipts',JSON.stringify(all));showHistory();alert('Receipt saved in this browser.');};
-$('new').onclick=()=>load({});$('print').onclick=()=>{render();window.print();};$('search').oninput=showHistory;
-load({});showHistory();
+$('save').onclick=()=>{const d=current();if(fields.some(k=>!d[k])){alert('Please fill all six details.');return;}const all=records();const key=d.appNo;const idx=all.findIndex(x=>x.key===key);d.key=key;if(idx>=0)all[idx]=d;else all.push(d);localStorage.setItem('sskSimpleReceipts',JSON.stringify(all));showHistory();alert('Receipt saved in this browser.');};
+$('new').onclick=()=>load({serviceDate:today()});$('print').onclick=()=>{render();window.print();};$('search').oninput=showHistory;
+load({serviceDate:today()});showHistory();
 </script></body></html>
