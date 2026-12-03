@@ -6,7 +6,7 @@
 <style>
 :root{--navy:#202b78;--gold:#e7cf75;--ink:#20243a}
 *{box-sizing:border-box}body{margin:0;background:#eef1f7;color:var(--ink);font:15px Arial,"Noto Sans Gurmukhi",sans-serif}
-header{background:var(--navy);color:#fff;padding:18px 24px}header h1{margin:0;font-size:23px}header small{opacity:.85}
+header{background:#fff;padding:12px 24px;border-bottom:4px solid var(--navy);display:flex;align-items:center;justify-content:center}header img{display:block;width:min(100%,520px);height:auto;max-height:112px;object-fit:contain}
 main{max-width:1100px;margin:22px auto;padding:0 16px;display:grid;grid-template-columns:minmax(280px,360px) 1fr;gap:20px}
 .panel,.preview{background:#fff;border:1px solid #d9deea;border-radius:12px;padding:18px;box-shadow:0 5px 18px #1725540b}
 h2{font-size:17px;margin:0 0 15px;color:var(--navy)}.field{display:flex;flex-direction:column;gap:6px;margin:13px 0}label{font-size:12px;font-weight:700;color:#555e70}input{width:100%;border:1px solid #cbd2df;border-radius:7px;padding:11px;font:inherit}
@@ -22,7 +22,7 @@ h2{font-size:17px;margin:0 0 15px;color:var(--navy)}.field{display:flex;flex-dir
 @media(max-width:820px){main{grid-template-columns:1fr}.receipt{min-width:0}}@media print{body{background:#fff}header,.no-print,main>.panel{display:none!important}main{display:block;margin:0;padding:0}.preview{border:0;box-shadow:none;padding:0}.receipt{max-width:none;width:100%;border-width:4px;border-radius:0}@page{size:A4 portrait;margin:12mm}}
 </style></head>
 <body>
-<header><h1>Sanjha Sewa Kendra</h1><small>Simple Customer Receipt / ਸਧਾਰਨ ਰਸੀਦ</small></header>
+<header><img src="assets/ssk-logo.svg" alt="Sanjha Sewa Kendra SSK Logo"></header>
 <main>
 <section class="panel no-print">
 <h2>Create Receipt / ਰਸੀਦ ਬਣਾਓ</h2>
@@ -38,7 +38,7 @@ h2{font-size:17px;margin:0 0 15px;color:var(--navy)}.field{display:flex;flex-dir
 </section>
 <section class="preview"><div class="receipt"><div class="r-inner">
 <div class="r-top">SANJHA SEWA KENDRA | CUSTOMER RECEIPT</div>
-<div class="r-head"><div class="brand"><div class="seal">SSK<br>LOGO</div><div><strong>Sanjha Sewa Kendra</strong><small>ਸਾਂਝਾ ਸੇਵਾ ਕੇਂਦਰ</small><small>Customer Service Centre</small></div></div><div class="appbox"><small>ਅਰਜ਼ੀ ਨੰਬਰ | APPLICATION NO.</small><b id="p-appNo">—</b></div></div>
+<div class="r-head"><div class="brand"><img src="assets/ssk-logo.svg" alt="Sanjha Sewa Kendra SSK Logo" style="width:250px;max-width:100%;height:auto;object-fit:contain"></div><div class="appbox"><small>ਅਰਜ਼ੀ ਨੰਬਰ | APPLICATION NO.</small><b id="p-appNo">—</b></div></div>
 <div class="servicebar"><small>ਸੇਵਾ ਦਾ ਨਾਮ | SERVICE NAME</small><strong id="p-service">—</strong></div>
 <div class="details"><div class="section-title">ਗਾਹਕ ਦਾ ਵੇਰਵਾ | CUSTOMER DETAILS</div><div class="data-table">
 <div class="data-row"><div class="key">ਗਾਹਕ ਦਾ ਨਾਮ<br>CUSTOMER NAME</div><div class="val" id="p-customer">—</div></div>
