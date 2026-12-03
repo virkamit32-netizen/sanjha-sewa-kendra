@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanjha Sewa Kendra | Billing</title>
+<style>
+:root{--navy:#202b78;--gold:#e7cf75;--ink:#20243a;--muted:#687083;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;background:#eef1f7;color:var(--ink);font:15px Arial,"Noto Sans Gurmukhi",sans-serif}
+header{background:var(--navy);color:white;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}header h1{margin:0;font-size:22px}header small{opacity:.85}
+main{max-width:1200px;margin:22px auto;padding:0 16px;display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:20px}
+.panel,.preview{background:white;border:1px solid #d9deea;border-radius:12px;padding:18px;box-shadow:0 5px 18px #1725540b}
+h2{font-size:17px;margin:0 0 14px;color:var(--navy)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}label{font-size:12px;font-weight:700;color:#555e70}input,select,textarea{width:100%;border:1px solid #cbd2df;border-radius:7px;padding:10px;font:inherit;background:#fff;color:#20243a}textarea{min-height:65px;resize:vertical}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}button{border:0;border-radius:7px;padding:10px 14px;font-weight:700;cursor:pointer;background:var(--navy);color:white}button.secondary{background:#e9edf6;color:var(--navy)}button.danger{background:#a33a3a}.hint{font-size:12px;color:var(--muted);line-height:1.5;margin-top:10px}
+.receipt{border:5px solid var(--navy);padding:7px;background:#fff;max-width:760px;margin:auto;font-family:Arial,"Noto Sans Gurmukhi",sans-serif}.r-inner{border:1px solid #cbd0db}.r-top{background:var(--navy);color:#fff;text-align:center;padding:8px;font-size:12px;font-weight:bold}.r-head{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;gap:12px}.brand{display:flex;gap:12px;align-items:center}.seal{width:55px;height:55px;border:2px solid #777;border-radius:50%;display:grid;place-items:center;color:#777;font-size:10px;text-align:center;font-weight:bold}.brand strong{display:block;font-size:14px;color:var(--navy)}.brand small{display:block;color:#555;margin-top:4px}.appbox{border:3px solid var(--navy);padding:7px 10px;text-align:center;min-width:145px}.appbox small{display:block;font-size:9px;color:#666}.appbox b{font-size:17px;letter-spacing:1px}.gst{border-top:1px solid #ddd;padding:7px 14px;font-size:10px;color:#555}.servicebar{background:#fffbea;border-top:1px solid var(--gold);border-bottom:2px solid var(--gold);padding:10px 14px;display:flex;justify-content:space-between;gap:10px}.servicebar small,.section-title small{display:block;color:#737373;font-size:9px;font-weight:bold;letter-spacing:.3px}.servicebar strong{font-size:14px}.details{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px}.section-title{font-size:11px;font-weight:bold;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:5px;margin-bottom:4px}.data-table{border:1px solid #ddd}.data-row{display:grid;grid-template-columns:45% 55%;min-height:38px;border-bottom:1px solid #ddd}.data-row:last-child{border:0}.data-row .key{background:#f5f5f5;padding:8px;font-size:9px;color:#666;font-weight:bold}.data-row .val{padding:8px;font-size:12px;font-weight:bold;overflow-wrap:anywhere}.fee{margin:0 12px 10px;border:1px solid #c9b66b;background:#fffef8;padding:10px 12px}.fee-title{font-size:11px;color:var(--navy);font-weight:bold;border-bottom:2px solid var(--navy);padding-bottom:6px}.fee-row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed #ddd;font-size:11px}.mode{display:flex;justify-content:space-between;color:var(--navy);font-size:11px;font-weight:bold;padding:8px 0 4px}.total{border-top:4px solid #e28a32;display:flex;justify-content:space-between;padding:8px 0 0;font-weight:bold;font-size:12px}.total b{font-size:22px;color:#39744b}.verify{margin:10px 12px;border:1px dashed #aaa;padding:10px;display:flex;gap:14px;align-items:center}.qr{width:65px;height:65px;border:1px solid #bbb;display:grid;place-items:center;font-size:9px;text-align:center;color:#666;padding:4px}.verify strong{font-size:11px;color:var(--navy)}.verify small{display:block;color:#555;font-size:10px;margin-top:5px}.generated{text-align:right;font-size:9px;color:#666;padding:0 14px 8px}.r-foot{border-top:3px solid var(--navy);padding:8px;text-align:center;font-size:9px;color:#666}.history{margin-top:18px}.history-item{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #eee;padding:9px 0;gap:8px;font-size:13px}
+@media(max-width:850px){main{grid-template-columns:1fr}.preview{overflow:auto}.receipt{min-width:560px}}@media print{body{background:#fff}.no-print,header,main>.panel{display:none!important}main{display:block;margin:0;padding:0}.preview{border:0;box-shadow:none;padding:0}.receipt{max-width:none;width:100%;border-width:4px;border-radius:0}.r-inner{border:0}@page{size:A4 landscape;margin:8mm}}
+</style></head>
+<body>
+<header><div><h1>Sanjha Sewa Kendra</h1><small>Online Billing & Citizen Receipt System</small></div><small>Punjabi + English • Print-ready receipt</small></header>
+<main>
+<section class="panel no-print">
+<h2>Create New Receipt / ਨਵੀਂ ਰਸੀਦ</h2>
+<div class="formgrid">
+<div class="field"><label>Application ID</label><input id="appId" placeholder="e.g. 26-0151949-0"></div>
+<div class="field"><label>Receipt Number</label><input id="receiptNo" placeholder="Auto generated"></div>
+<div class="field full"><label>Service Name / ਸੇਵਾ ਦਾ ਨਾਮ</label><input id="service" value="Senior citizen identity card"></div>
+<div class="field"><label>Applicant Name / ਬਿਨੈਕਾਰ ਦਾ ਨਾਮ</label><input id="applicant" placeholder="Applicant name"></div>
+<div class="field"><label>Father / Husband Name</label><input id="father" placeholder="Father / husband name"></div>
+<div class="field"><label>Mobile / ਮੋਬਾਈਲ</label><input id="mobile" inputmode="tel" placeholder="Mobile number"></div>
+<div class="field full"><label>Address / ਪਤਾ</label><textarea id="address" placeholder="Full address"></textarea></div>
+<div class="field"><label>Beneficiary Name</label><input id="beneficiary" placeholder="Beneficiary name"></div>
+<div class="field"><label>Submission Date</label><input id="submission" type="date"></div>
+<div class="field"><label>Est. Date of Completion</label><input id="completion" type="date"></div>
+<div class="field"><label>Payment Date</label><input id="payment" type="date"></div>
+<div class="field"><label>Facilitation Charges (₹)</label><input id="facilitation" type="number" min="0" step=".01" value="20"></div>
+<div class="field"><label>Government Fee (₹)</label><input id="govfee" type="number" min="0" step=".01" value="0"></div>
+<div class="field"><label>Mode of Payment</label><select id="mode"><option>Online</option><option>Cash</option><option>UPI</option><option>Card</option></select></div>
+<div class="field"><label>GST No. (optional)</label><input id="gst" placeholder="GST number"></div>
+</div>
+<div class="actions"><button id="save">Save Receipt</button><button class="secondary" id="new">New / Clear</button><button class="secondary" id="print">Print / PDF</button></div>
+<p class="hint">Records are stored in this browser on this device only. Export/backup is not yet connected to a cloud database. This is an independent centre receipt template, not an official Punjab Government receipt. Do not use a government emblem or imply government verification unless authorised.</p>
+<div class="history"><h2>Saved Receipts / ਪੁਰਾਣੀਆਂ ਰਸੀਦਾਂ</h2><input id="search" placeholder="Search by name, application ID or receipt no."><div id="historyList"></div></div>
+</section>
+<section class="preview"><div class="receipt" id="receipt"><div class="r-inner">
+<div class="r-top">SANJHA SEWA KENDRA | CITIZEN PAYMENT RECEIPT</div>
+<div class="r-head"><div class="brand"><div class="seal">SSK<br>LOGO</div><div><strong>Sanjha Sewa Kendra</strong><small>ਸਾਂਝਾ ਸੇਵਾ ਕੇਂਦਰ</small><small>Citizen Services & Facilitation Centre</small></div></div><div class="appbox"><small>ਅਰਜ਼ੀ ਨੰਬਰ | APPLICATION ID</small><b id="p-appId">—</b></div></div>
+<div class="gst" id="p-gst">GST NO.: —</div>
+<div class="servicebar"><div><small>ਸੇਵਾ ਦਾ ਨਾਮ | SERVICE NAME</small><strong id="p-service">Senior citizen identity card</strong></div><div style="text-align:right"><small>ਰਸੀਦ ਨੰਬਰ | RECEIPT NUMBER</small><strong id="p-receiptNo">—</strong></div></div>
+<div class="details"><div><div class="section-title">ਅਰਜ਼ੀ ਦਾ ਵੇਰਵਾ | APPLICATION DETAIL</div><div class="data-table">
+<div class="data-row"><div class="key">ਬਿਨੈਕਾਰ ਦਾ ਨਾਮ<br>APPLICANT NAME</div><div class="val" id="p-applicant">—</div></div>
+<div class="data-row"><div class="key">ਪਿਤਾ / ਪਤੀ<br>FATHER / HUSBAND</div><div class="val" id="p-father">—</div></div>
+<div class="data-row"><div class="key">ਮੋਬਾਈਲ<br>MOBILE</div><div class="val" id="p-mobile">—</div></div>
+<div class="data-row"><div class="key">ਪਤਾ<br>ADDRESS</div><div class="val" id="p-address">—</div></div></div></div>
+<div><div class="section-title">ਮਹੱਤਵਪੂਰਨ ਮਿਤੀਆਂ | IMPORTANT DATES</div><div class="data-table">
+<div class="data-row"><div class="key">ਲਾਭਪਾਤਰੀ ਦਾ ਨਾਮ<br>BENEFICIARY NAME</div><div class="val" id="p-beneficiary">—</div></div>
+<div class="data-row"><div class="key">ਅਰਜ਼ੀ ਜਮ੍ਹਾਂ ਕਰਨ ਦੀ ਮਿਤੀ<br>APPLICATION SUBMISSION DATE</div><div class="val" id="p-submission">—</div></div>
+<div class="data-row"><div class="key">ਅਨੁਮਾਨਿਤ ਮਿਤੀ<br>EST. DATE OF COMPLETION</div><div class="val" id="p-completion">—</div></div>
+<div class="data-row"><div class="key">ਭੁਗਤਾਨ ਦੀ ਮਿਤੀ<br>PAYMENT DATE</div><div class="val" id="p-payment">—</div></div></div></div></div>
+<div class="fee"><div class="fee-title">ਫੀਸ ਵੇਰਵਾ | FEE DETAILS</div><div class="fee-row"><span>Facilitation Charges</span><b id="p-facilitation">₹ 20.00</b></div><div class="fee-row"><span>Government Fee</span><b id="p-govfee">₹ 0.00</b></div><div class="mode"><span>ਭੁਗਤਾਨ ਦਾ ਢੰਗ<br>Mode of Payment</span><span id="p-mode">Online</span></div><div class="total"><span>TOTAL PAID</span><b id="p-total">₹ 20.00</b></div></div>
+<div class="verify"><div class="qr">LOCAL<br>RECEIPT<br>REFERENCE</div><div><strong>ਰਸੀਦ ਦੀ ਪ੍ਰਮਾਣਿਕਤਾ | RECEIPT REFERENCE</strong><small id="p-verify">Keep this receipt number for your records.</small><small>Helpline / Support: Add your centre contact number</small></div></div>
+<div class="generated" id="p-generated"></div><div class="r-foot">For any information or suggestions related to your application, please contact Sanjha Sewa Kendra.</div>
+</div></div></section>
+</main>
+<script>
+const ids=['appId','receiptNo','service','applicant','father','mobile','address','beneficiary','submission','completion','payment','facilitation','govfee','mode','gst'];
+const $=id=>document.getElementById(id);
+const money=n=>'₹ '+(Number(n)||0).toFixed(2);
+const dateText=v=>v?new Date(v+'T00:00:00').toLocaleDateString('en-IN',{day:'2-digit',month:'2-digit',year:'numeric'}):'—';
+function data(){return Object.fromEntries(ids.map(id=>[id,$(id).value.trim()]));}
+function setForm(d){ids.forEach(id=>$(id).value=d[id]??(id==='facilitation'?'20':id==='govfee'?'0':id==='mode'?'Online':''));render();}
+function render(){const d=data();const map={appId:'appId',receiptNo:'receiptNo',service:'service',applicant:'applicant',father:'father',mobile:'mobile',address:'address',beneficiary:'beneficiary',mode:'mode',gst:'gst'};Object.entries(map).forEach(([a,b])=>$('p-'+a).textContent=d[b]||'—');['submission','completion','payment'].forEach(k=>$('p-'+k).textContent=dateText(d[k]));$('p-facilitation').textContent=money(d.facilitation);$('p-govfee').textContent=money(d.govfee);$('p-total').textContent=money((Number(d.facilitation)||0)+(Number(d.govfee)||0));$('p-generated').textContent='Generated on '+new Date().toLocaleString('en-IN');$('p-verify').textContent='Receipt reference: '+(d.receiptNo||'—')+' • Application: '+(d.appId||'—');}
+function newNo(){const dt=new Date();return 'SSK-'+String(dt.getFullYear()).slice(-2)+String(dt.getMonth()+1).padStart(2,'0')+String(dt.getDate()).padStart(2,'0')+'-'+Math.floor(1000+Math.random()*9000);}
+function list(){let all=JSON.parse(localStorage.getItem('sskReceipts')||'[]');const q=$('search').value.toLowerCase();$('historyList').innerHTML='';all.filter(d=>[d.applicant,d.appId,d.receiptNo,d.service].join(' ').toLowerCase().includes(q)).slice().reverse().forEach(d=>{const div=document.createElement('div');div.className='history-item';const span=document.createElement('span');span.textContent=(d.receiptNo||'')+' · '+(d.applicant||'No name')+' · '+money((+d.facilitation||0)+(+d.govfee||0));const load=document.createElement('button');load.className='secondary';load.textContent='Open';load.onclick=()=>setForm(d);const del=document.createElement('button');del.className='danger';del.textContent='Delete';del.onclick=()=>{if(confirm('Delete this saved receipt?')){localStorage.setItem('sskReceipts',JSON.stringify(all.filter(x=>x.receiptNo!==d.receiptNo)));list();}};div.append(span,load,del);$('historyList').append(div);});}
+ids.forEach(id=>$(id).addEventListener('input',render));
+$('save').onclick=()=>{const d=data();if(!d.applicant&&!d.appId){alert('Enter Applicant Name or Application ID first.');return;}if(!d.receiptNo){d.receiptNo=newNo();$('receiptNo').value=d.receiptNo;}const all=JSON.parse(localStorage.getItem('sskReceipts')||'[]').filter(x=>x.receiptNo!==d.receiptNo);all.push(d);localStorage.setItem('sskReceipts',JSON.stringify(all));render();list();alert('Receipt saved in this browser.');};
+$('new').onclick=()=>{setForm({receiptNo:newNo(),submission:new Date().toISOString().slice(0,10),payment:new Date().toISOString().slice(0,10)});};
+$('print').onclick=()=>{render();window.print();};$('search').oninput=list;
+setForm({receiptNo:newNo(),submission:new Date().toISOString().slice(0,10),payment:new Date().toISOString().slice(0,10)});list();
+</script></body></html>
