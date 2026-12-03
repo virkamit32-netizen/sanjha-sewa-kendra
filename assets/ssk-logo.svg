@@ -1,24 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">Sanjha Sewa Kendra SSK Logo</title><desc id="desc">Sanjha Sewa Kendra logo with SSK service desk emblem in navy, saffron and green.</desc>
-<rect width="1200" height="340" rx="18" fill="#fff"/>
-<g transform="translate(18 12)">
- <circle cx="158" cy="158" r="139" fill="none" stroke="#f28b16" stroke-width="17" stroke-dasharray="470 405" transform="rotate(135 158 158)"/>
- <circle cx="158" cy="158" r="139" fill="none" stroke="#168b45" stroke-width="17" stroke-dasharray="330 545" transform="rotate(-45 158 158)"/>
- <path d="M66 125 Q95 90 123 126 L158 162 L193 126 Q221 91 250 125 L225 178 Q205 212 158 218 Q111 212 91 178Z" fill="#193a8a"/>
- <circle cx="108" cy="93" r="17" fill="#f28b16"/><circle cx="158" cy="70" r="19" fill="#193a8a"/><circle cx="208" cy="93" r="17" fill="#168b45"/>
- <rect x="76" y="175" width="164" height="94" rx="10" fill="#17347d" stroke="#f28b16" stroke-width="5"/>
- <rect x="88" y="187" width="140" height="64" rx="5" fill="#fff"/>
- <text x="158" y="232" font-family="Arial,sans-serif" font-size="48" font-weight="800" text-anchor="middle" fill="#17347d">SSK</text>
- <path d="M46 286 Q158 340 270 286 L250 312 Q158 357 66 312Z" fill="#17347d"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">Sanjha Sewa Kendra SSK Logo</title>
+<desc id="desc">Sanjha Sewa Kendra logo with saffron and green circular swoosh, helping hands, SSK laptop emblem, Punjabi and English name, and service tagline.</desc>
+<rect width="1200" height="400" fill="#fff"/>
+<g transform="translate(8 10)">
+ <path d="M300 182 A145 145 0 0 0 45 102" fill="none" stroke="#f58216" stroke-width="18" stroke-linecap="round"/>
+ <path d="M35 190 A145 145 0 0 0 290 250" fill="none" stroke="#168b45" stroke-width="18" stroke-linecap="round"/>
+ <path d="M56 115 Q100 77 137 112 L177 153 L214 113 Q252 78 286 115 L263 166 Q245 205 174 222 Q101 205 79 166Z" fill="#183b8a"/>
+ <circle cx="105" cy="81" r="17" fill="#f58216"/><circle cx="174" cy="53" r="21" fill="#183b8a"/><circle cx="242" cy="81" r="17" fill="#168b45"/>
+ <path d="M66 216 Q22 226 23 266 Q27 291 63 304 L115 328 Q142 339 165 319 L174 309 Q183 338 209 329 L276 291 Q306 273 290 247 Q280 229 259 239 L213 264 L224 250 Q238 228 219 216 Q204 207 190 225 L169 247 L146 224 Q126 205 111 220 Q98 232 110 250 L128 270 L79 240 Q61 229 66 216Z" fill="#183b8a"/>
+ <rect x="89" y="171" width="174" height="111" rx="10" fill="#17347d" stroke="#f58216" stroke-width="7"/>
+ <rect x="101" y="183" width="150" height="78" rx="5" fill="#fff"/>
+ <text x="176" y="244" font-family="Arial,sans-serif" font-size="57" font-weight="900" text-anchor="middle" fill="#17347d">SSK</text>
+ <path d="M72 287 Q176 330 280 287 L261 316 Q176 354 91 316Z" fill="#17347d"/>
 </g>
-<g font-family="Arial,'Noto Sans Gurmukhi',sans-serif" fill="#172f78">
- <text x="330" y="111" font-size="61" font-weight="800">ਸਾਂਝਾ ਸੇਵਾ ਕੇਂਦਰ</text>
- <path d="M330 137 H1148" stroke="#f28b16" stroke-width="5"/>
- <circle cx="739" cy="137" r="13" fill="#17347d"/><circle cx="739" cy="137" r="7" fill="none" stroke="#fff" stroke-width="2"/>
- <text x="330" y="218" font-size="66" font-weight="800" letter-spacing="-1">Sanjha Sewa Kendra</text>
- <rect x="330" y="244" width="815" height="54" rx="27" fill="#17347d"/>
- <text x="737" y="281" text-anchor="middle" font-size="28" font-weight="700" font-style="italic" fill="#fff">Seva • Sahuliyat • Sada Hi Aapke Saath</text>
+<g font-family="Arial,'Noto Sans Gurmukhi',sans-serif" fill="#102d70">
+ <text x="340" y="133" font-size="73" font-weight="800">ਸਾਂਝਾ ਸੇਵਾ ਕੇਂਦਰ</text>
+ <path d="M340 159 H1165" stroke="#f58216" stroke-width="5"/>
+ <circle cx="755" cy="159" r="13" fill="#17347d"/><circle cx="755" cy="159" r="7" fill="none" stroke="#fff" stroke-width="2"/>
+ <text x="340" y="248" font-size="75" font-weight="800" letter-spacing="-2">Sanjha Sewa Kendra</text>
+ <rect x="340" y="274" width="820" height="60" rx="30" fill="#17347d"/>
+ <text x="750" y="315" text-anchor="middle" font-size="31" font-weight="700" font-style="italic" fill="#fff">Seva • Sahuliyat • Sada Hi Aapke Saath</text>
 </g>
-<path d="M328 320 Q600 292 870 318 Q1030 335 1152 307" fill="none" stroke="#f28b16" stroke-width="7" stroke-linecap="round"/>
-<path d="M350 330 Q620 306 880 329 Q1030 344 1140 320" fill="none" stroke="#168b45" stroke-width="5" stroke-linecap="round"/>
+<path d="M340 354 Q650 323 900 354 Q1060 374 1170 341" fill="none" stroke="#f58216" stroke-width="8" stroke-linecap="round"/>
+<path d="M360 367 Q660 339 905 367 Q1060 384 1157 356" fill="none" stroke="#168b45" stroke-width="6" stroke-linecap="round"/>
 </svg>
